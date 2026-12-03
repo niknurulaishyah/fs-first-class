@@ -35,7 +35,6 @@ $nama = "NIK";
 echo "Name$nama";
 echo 'Name$nama';
 
-echo "<hr>";
 
 // Defining costant
 define ("SITE_URL","http://pkt.mypolycc.edu.my") . "<br>";
